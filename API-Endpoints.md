@@ -1,5 +1,9 @@
-1. /api/datasets/ui
-2. 
-/api/datasets/ui
-/api/datasets/ui
-/api/datasets/ui
+### 1. /api/datasets/ui 
+### 2. /api/datasets/samples
+### 3. /api/datasets/signatureData
+### 4. /api/datasets/updateSignatures
+### 5. /api/datasets/matchedCoordinates
+### 6. /api/datasets/genes
+### 7. /api/datasets/heatmapData
+### 8. /api/datasets/singleUidData
+### 9. /api/datasets/interactiveFilter
