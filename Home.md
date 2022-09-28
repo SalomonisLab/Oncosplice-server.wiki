@@ -36,11 +36,4 @@ const = require('')
 > should be the exact name of the folder or file you wish to import
 
 
-API calls endpoints:
-
-1. metadata - 
-2. cancerdata
-3. signatures
-4. 
-
  
