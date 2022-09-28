@@ -1,13 +1,13 @@
 ### 1. .../api/datasets/ui
-> `Post request`:>  "data": {
+> `Post request(JSON)`:>  "data": {
 > 		"cancerType": "GBM",
 > 		}
 ### 2. .../api/datasets/samples
-> `Post request`:>  "data": {
+> `Post request(JSON)`:>  "data": {
 > 		"cancerType": "GBM",
 > 		}
 ### 3. .../api/datasets/signatureData
-> `Post request`:>  "data": {
+> `Post request(JSON)`:>  "data": {
 > 		"cancerType": "GBM",
 > 		"selectedField": {"key": "psi_tcga_gbm_r1_v2_vs_others"},
 > 		}
