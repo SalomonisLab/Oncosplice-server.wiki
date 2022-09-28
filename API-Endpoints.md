@@ -1,7 +1,5 @@
 ### 1. .../api/datasets/ui
-> `Post request(JSON)`:>  "data": {
-> 		"cancerType": "GBM",
-> 		}
+> `Post request(JSON)`:>  "data": { "GBM" }
 ### 2. .../api/datasets/samples
 > `Post request(JSON)`:>  "data": {
 > 		"cancerType": "GBM",
